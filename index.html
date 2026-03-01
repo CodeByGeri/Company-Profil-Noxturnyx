@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noxturnyx | Company Profile</title>
+  <meta name="description" content="Noxturnyx adalah company profile brand t-shirt dan jersey premium dengan desain modern, custom, dan sporty." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Konfigurasi tema Tailwind kustom untuk branding Noxturnyx.
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Poppins', 'sans-serif'],
+            body: ['Montserrat', 'sans-serif']
+          },
+          colors: {
+            nox: {
+              dark: '#070b12',
+              deep: '#0f1a2b',
+              blue: '#ff7a18',
+              neon: '#ffd28f',
+              rose: '#ff5f1f'
+            }
+          },
+          boxShadow: {
+            glow: '0 0 20px rgba(0, 209, 255, 0.35)',
+            rose: '0 0 24px rgba(255, 79, 129, 0.35)'
+          },
+          backgroundImage: {
+            grid: 'radial-gradient(circle at 1px 1px, rgba(255,255,255,.08) 1px, transparent 0)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-body bg-nox-dark text-slate-100 overflow-x-hidden">
+  <!-- Efek spotlight cursor untuk desktop -->
+  <div class="cursor-fx hidden md:block" id="cursorFx"></div>
+
+  <!-- Header + navigasi utama -->
+  <header class="fixed top-0 inset-x-0 z-50 transition-all duration-300" id="navbar">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="rounded-2xl border border-white/10 bg-nox-dark/70 backdrop-blur-xl px-4 sm:px-6 py-3 flex items-center justify-between">
+        <a href="#" class="font-display text-xl sm:text-2xl font-extrabold tracking-wide">
+          <span class="text-white">Nox</span><span class="text-nox-blue">turnyx</span>
+        </a>
+
+        <button id="menuBtn" class="lg:hidden p-2 rounded-lg border border-white/20" aria-label="Toggle Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <ul class="hidden lg:flex items-center gap-8 text-sm font-medium" id="desktopMenu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang</a></li>
+          <li><a href="#layanan" class="nav-link">Layanan</a></li>
+          <li><a href="#katalog" class="nav-link">Katalog</a></li>
+          <li><a href="#proses" class="nav-link">Proses</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div id="mobileMenu" class="lg:hidden hidden mt-3 rounded-2xl border border-white/10 bg-nox-dark/95 backdrop-blur-xl p-4">
+        <ul class="space-y-3 text-sm font-medium">
+          <li><a class="mobile-link" href="#home">Home</a></li>
+          <li><a class="mobile-link" href="#tentang">Tentang</a></li>
+          <li><a class="mobile-link" href="#layanan">Layanan</a></li>
+          <li><a class="mobile-link" href="#katalog">Katalog</a></li>
+          <li><a class="mobile-link" href="#proses">Proses</a></li>
+          <li><a class="mobile-link" href="#faq">FAQ</a></li>
+          <li><a class="mobile-link" href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section id="home" class="relative min-h-screen flex items-center hero-redesign overflow-hidden">
+      <div class="absolute inset-0 bg-grid bg-[size:24px_24px] opacity-30"></div>
+      <div class="hero-spot hero-spot-blue"></div>
+      <div class="hero-spot hero-spot-rose"></div>
+      <div class="hero-spot hero-spot-neon"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-28 pb-14 relative z-10">
+        <div class="grid lg:grid-cols-[1.05fr_0.95fr] gap-10 items-center">
+          <div class="space-y-6 reveal">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm">
+              <span class="h-2 w-2 rounded-full bg-nox-neon pulse-dot"></span>
+              Apparel Partner for Team, Event, and Brand
+            </div>            <h1 class="font-display text-4xl sm:text-5xl xl:text-6xl leading-tight font-extrabold max-w-2xl">
+              Jersey & T-Shirt
+              <span class="text-gradient block">Untuk Identitas Tim</span>
+            </h1>
+
+            <p class="text-slate-300 max-w-xl text-sm sm:text-base">
+              Noxturnyx membantu komunitas, sekolah, corporate, dan esports menciptakan apparel yang nyaman dipakai, kuat diproduksi massal, dan berkarakter secara visual.
+            </p>
+
+            <div class="flex flex-wrap gap-3">
+              <a href="#katalog" class="btn-primary">Lihat Katalog</a>
+              <a href="#kontak" class="btn-secondary">Mulai Konsultasi</a>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 sm:gap-4 max-w-xl pt-2 text-center">
+              <div class="hero-metric tilt-card">
+                <h3 class="count" data-target="320">0</h3>
+                <p>Project Selesai</p>
+              </div>
+              <div class="hero-metric tilt-card">
+                <h3 class="count" data-target="85">0</h3>
+                <p>Kota Terlayani</p>
+              </div>
+              <div class="hero-metric tilt-card">
+                <h3 class="count" data-target="99">0</h3>
+                <p>% Repeat Order</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative reveal">
+            <div class="hero-stage">
+              <div class="hero-main-card tilt-card">
+                <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1200&q=80" alt="Jersey Noxturnyx" class="w-full h-[390px] sm:h-[460px] object-cover rounded-2xl">
+                <div class="hero-overlay">
+                  <h3>NTX Pro Match Kit</h3>
+                  <p>Dry-fit, breathable, full custom printing.</p>
+                </div>
+              </div>
+
+              <div class="hero-floating hero-floating-left tilt-card">
+                <p class="hero-floating-label">Fast Mockup</p>
+                <h4>48 Jam</h4>
+                <span>Preview desain siap presentasi.</span>
+              </div>
+
+              <div class="hero-floating hero-floating-right tilt-card">
+                <p class="hero-floating-label">Fabric Option</p>
+                <h4>12+ Bahan</h4>
+                <span>Combed, cotton bamboo, dry-fit premium.</span>
+              </div>
+
+              <div class="hero-mini-grid">
+                <article class="hero-mini-card tilt-card">
+                  <p>Jahitan Double Stitch</p>
+                </article>
+                <article class="hero-mini-card tilt-card">
+                  <p>Warna Anti Pudar</p>
+                </article>
+                <article class="hero-mini-card tilt-card">
+                  <p>Size S sampai 5XL</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand/client strip berjalan -->
+    <section class="py-8 border-y border-white/10 bg-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="brand-strip reveal">
+          <div class="brand-track">
+            <span>NTX SPORT CLUB</span>
+            <span>GARUDA FUTSAL</span>
+            <span>ALPHA ESPORTS</span>
+            <span>SMA NUSANTARA</span>
+            <span>RUNNERS JKT</span>
+            <span>EVENT KAMPUS</span>
+            <span>NTX SPORT CLUB</span>
+            <span>GARUDA FUTSAL</span>
+            <span>ALPHA ESPORTS</span>
+            <span>SMA NUSANTARA</span>
+            <span>RUNNERS JKT</span>
+            <span>EVENT KAMPUS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang perusahaan -->
+    <section id="tentang" class="py-20 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div class="reveal">
+            <h2 class="section-title">Tentang Noxturnyx</h2>
+            <p class="text-slate-300 mt-4 leading-relaxed">
+              Noxturnyx adalah perusahaan apparel yang fokus pada kualitas jahitan, ketahanan warna, dan kenyamanan pemakaian. Kami melayani produksi t-shirt dan jersey dari skala kecil sampai massal untuk event, sekolah, komunitas, esports, dan corporate.
+            </p>
+            <p class="text-slate-300 mt-4 leading-relaxed">
+              Dengan sistem produksi modern dan tim desain kreatif, kami memastikan setiap produk punya identitas visual kuat dan cocok untuk branding jangka panjang.
+            </p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4 reveal">
+            <div class="feature-card tilt-card">
+              <h3>Material Premium</h3>
+              <p>Combed 24s/30s & dry-fit teknologi cepat kering.</p>
+            </div>
+            <div class="feature-card tilt-card">
+              <h3>Custom Full</h3>
+              <p>Warna, motif, nama, nomor, logo bisa disesuaikan.</p>
+            </div>
+            <div class="feature-card tilt-card">
+              <h3>Produksi Cepat</h3>
+              <p>Lead time efisien dengan quality control ketat.</p>
+            </div>
+            <div class="feature-card tilt-card">
+              <h3>Harga Kompetitif</h3>
+              <p>Skema harga fleksibel untuk berbagai skala order.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Layanan utama -->
+    <section id="layanan" class="py-20 sm:py-24 bg-nox-deep/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="section-title text-center reveal">Layanan Noxturnyx</h2>
+        <p class="text-center text-slate-300 max-w-2xl mx-auto mt-3 reveal">Kami tidak hanya produksi, tapi bantu dari ide awal sampai produk siap dipakai tim Anda.</p>
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="service-card reveal tilt-card">
+            <h3>Design Consultation</h3>
+            <p>Diskusi konsep visual agar jersey atau t-shirt sesuai identitas komunitas/brand.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <h3>Mockup Cepat</h3>
+            <p>Preview desain sebelum produksi untuk meminimalkan revisi di tahap akhir.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <h3>Printing & Sublim</h3>
+            <p>Teknik cetak detail tinggi, warna stabil, dan tahan lama untuk pemakaian aktif.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <h3>Pattern & Size Grid</h3>
+            <p>Pengaturan ukuran lengkap (S-5XL) dengan opsi fit pria, wanita, dan unisex.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <h3>Packing Brandable</h3>
+            <p>Opsional kemasan custom label untuk kebutuhan retail dan event skala besar.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <h3>After Sales Support</h3>
+            <p>Bantuan reorder cepat untuk tim baru, batch tambahan, atau pembaruan roster.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog produk + filter kategori -->
+    <section id="katalog" class="py-20 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="section-title text-center reveal">Katalog Produk Lengkap</h2>
+        <p class="text-center text-slate-300 max-w-2xl mx-auto mt-3 reveal">Pilih kategori produk sesuai kebutuhan: kasual, olahraga, atau custom tim.</p>
+
+        <div class="mt-8 flex flex-wrap justify-center gap-3 reveal">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="tshirt">T-Shirt</button>
+          <button class="filter-btn" data-filter="jersey">Jersey</button>
+          <button class="filter-btn" data-filter="custom">Custom Pack</button>
+        </div>
+
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="catalogGrid">
+          <article class="catalog-card reveal tilt-card" data-category="tshirt">
+            <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=80" alt="T-shirt Urban" class="product-img">
+            <div class="p-5">
+              <h3>T-Shirt Urban Series</h3>
+              <p>Bahan combed lembut untuk daily wear premium.</p>
+            </div>
+          </article>
+          <article class="catalog-card reveal tilt-card" data-category="jersey">
+            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=800&q=80" alt="Jersey Pro" class="product-img">
+            <div class="p-5">
+              <h3>Jersey Pro Performance</h3>
+              <p>Dry-fit ringan dengan sirkulasi udara optimal.</p>
+            </div>
+          </article>
+          <article class="catalog-card reveal tilt-card" data-category="custom">
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80" alt="Custom Team" class="product-img">
+            <div class="p-5">
+              <h3>Custom Team Pack</h3>
+              <p>Paket lengkap jersey + celana + nama + nomor.</p>
+            </div>
+          </article>
+          <article class="catalog-card reveal tilt-card" data-category="tshirt">
+            <img src="https://images.unsplash.com/photo-1484519332611-516457305ff6?auto=format&fit=crop&w=800&q=80" alt="Oversize Tee" class="product-img">
+            <div class="p-5">
+              <h3>Oversize Street Tee</h3>
+              <p>Potongan modern dengan siluet trend streetwear.</p>
+            </div>
+          </article>
+          <article class="catalog-card reveal tilt-card" data-category="jersey">
+            <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=800&q=80" alt="Cycling Jersey" class="product-img">
+            <div class="p-5">
+              <h3>Cycling Race Jersey</h3>
+              <p>Stretch fabric untuk mobilitas tinggi dan keringat cepat menguap.</p>
+            </div>
+          </article>
+          <article class="catalog-card reveal tilt-card" data-category="custom">
+            <img src="https://images.unsplash.com/photo-1527719327859-c6ce80353573?auto=format&fit=crop&w=800&q=80" alt="Corporate Pack" class="product-img">
+            <div class="p-5">
+              <h3>Corporate Event Pack</h3>
+              <p>Seragam event profesional dengan opsi brand kit.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proses kerja -->
+    <section id="proses" class="py-20 sm:py-24 bg-nox-deep/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="section-title text-center reveal">Proses Kerja</h2>
+        <p class="text-center text-slate-300 max-w-2xl mx-auto mt-3 reveal">Alur kerja kami dibuat simpel, cepat, dan transparan untuk setiap project.</p>
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="process-card reveal">
+            <span>01</span>
+            <h3>Brief</h3>
+            <p>Kirim kebutuhan desain, jumlah, dan deadline produksi.</p>
+          </div>
+          <div class="process-card reveal">
+            <span>02</span>
+            <h3>Desain</h3>
+            <p>Tim kami membuat mockup visual untuk persetujuan.</p>
+          </div>
+          <div class="process-card reveal">
+            <span>03</span>
+            <h3>Produksi</h3>
+            <p>Cetak, jahit, dan quality control dilakukan detail.</p>
+          </div>
+          <div class="process-card reveal">
+            <span>04</span>
+            <h3>Pengiriman</h3>
+            <p>Produk siap kirim ke seluruh Indonesia dengan aman.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section id="testimoni" class="py-20 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="section-title text-center reveal">Testimoni Klien</h2>
+        <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="testimonial-card reveal tilt-card">
+            <p>"Bahannya adem, jahitan rapi, dan warna jersey tim kami keluar banget. Reorder pasti di Noxturnyx."</p>
+            <h3>Rafi - Manager Futsal Club</h3>
+          </article>
+          <article class="testimonial-card reveal tilt-card">
+            <p>"Proses cepat, respons tim desain jelas. Cocok buat event kampus dengan deadline mepet."</p>
+            <h3>Putri - Panitia Event Kampus</h3>
+          </article>
+          <article class="testimonial-card reveal tilt-card">
+            <p>"Custom corporate tee kami jadi lebih premium, packaging juga rapi dan siap dibagikan ke peserta."</p>
+            <h3>Aditya - Marketing Lead</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ dengan accordion -->
+    <section id="faq" class="py-20 sm:py-24 bg-nox-deep/60">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="section-title text-center reveal">FAQ</h2>
+        <div class="mt-10 space-y-4">
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>Minimum order berapa pcs?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Minimum order mulai dari 12 pcs untuk custom jersey dan 24 pcs untuk t-shirt custom.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>Berapa lama proses produksi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Rata-rata 7-14 hari kerja tergantung kuantitas, jenis bahan, dan tingkat kompleksitas desain.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>Apakah bisa request ukuran khusus?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Bisa, kami menyediakan opsi size chart custom termasuk big size dan youth size sesuai kebutuhan tim.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>Apakah tersedia revisi desain?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Tersedia revisi pada tahap mockup agar hasil final sesuai ekspektasi sebelum produksi massal.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>Pengiriman bisa ke luar kota?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Bisa, kami melayani pengiriman ke seluruh Indonesia dengan opsi ekspedisi reguler dan express.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA section -->
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="cta-banner reveal">
+          <div>
+            <h2 class="section-title">Siap Bangun Identitas Tim Kamu?</h2>
+            <p class="text-slate-300 mt-2">Diskusikan kebutuhan t-shirt dan jersey custom sekarang juga.</p>
+          </div>
+          <a href="#kontak" class="btn-primary">Mulai Sekarang</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form kontak -->
+    <section id="kontak" class="py-20 sm:py-24 bg-nox-deep/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-8 sm:p-10 reveal">
+          <div class="grid lg:grid-cols-2 gap-10 items-center">
+            <div>
+              <h2 class="section-title">Hubungi Noxturnyx</h2>
+              <p class="mt-4 text-slate-300">Siap buat project t-shirt atau jersey custom? Tim kami siap bantu dari konsep sampai produksi.</p>
+              <div class="mt-6 space-y-2 text-slate-200">
+                <p>Email: hello@noxturnyx.com</p>
+                <p>WhatsApp: +62 812-3456-7890</p>
+                <p>Alamat: Jakarta, Indonesia</p>
+              </div>
+            </div>
+            <form class="space-y-4" onsubmit="event.preventDefault(); showToast();">
+              <input class="form-input" type="text" placeholder="Nama" required>
+              <input class="form-input" type="email" placeholder="Email" required>
+              <textarea class="form-input" rows="4" placeholder="Kebutuhan order"></textarea>
+              <button type="submit" class="btn-primary w-full sm:w-auto">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-6 border-t border-white/10 text-center text-sm text-slate-400">
+    � <span id="year"></span> Noxturnyx. All rights reserved.
+  </footer>
+
+  <!-- Toast notifikasi submit form -->
+  <div id="toast" class="toast">Pesan terkirim. Tim Noxturnyx akan menghubungi Anda.</div>
+
+  <!-- Script interaksi halaman -->
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
